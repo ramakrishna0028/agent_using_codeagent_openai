@@ -1,0 +1,9 @@
+pypdf
+langchain-text-splitters
+langchain-community
+sentence_transformers
+langchain-chroma
+smolagents
+langchain
+python-dotenv
+langchain-groq

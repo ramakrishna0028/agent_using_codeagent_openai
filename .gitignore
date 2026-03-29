@@ -1,0 +1,21 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Vector DB
+chroma_lagchain_db/
+chroma_langchain_db/
