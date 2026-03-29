@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from smolagents import CodeAgent, tool, OpenAIServerModel
-from langchain_community.embeddings import HuggingFaceBgeEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
 
 # Load API keys from .env
@@ -10,7 +10,7 @@ load_dotenv()
 # -------------------------------
 # Embeddings for vector store
 # -------------------------------
-hf = HuggingFaceBgeEmbeddings(
+hf = HuggingFaceEmbeddings(
     model_name="BAAI/bge-small-en",
     model_kwargs={"device": "cpu"},
     encode_kwargs={"normalize_embeddings": True}

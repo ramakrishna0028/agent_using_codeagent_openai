@@ -7,3 +7,4 @@ smolagents
 langchain
 python-dotenv
 langchain-groq
+langchain-huggingface
